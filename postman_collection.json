@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "Modex Ticket Booking API",
+    "_postman_id": "modex-sample-collection",
+    "description": "Basic API requests for Modex backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:4000/", "protocol": "http", "host": ["localhost"], "port": "4000", "path": [""] }
+      }
+    },
+    {
+      "name": "Create Show",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"name\":\"Test Bus\",\"start_time\":\"2025-12-12T10:00:00Z\",\"total_seats\":40}" },
+        "url": { "raw": "http://localhost:4000/api/shows", "protocol": "http", "host": ["localhost"], "port": "4000", "path": ["api","shows"] }
+      }
+    },
+    {
+      "name": "List Shows",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:4000/api/shows", "protocol": "http", "host": ["localhost"], "port": "4000", "path": ["api","shows"] }
+      }
+    },
+    {
+      "name": "Create Booking",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"show_id\":1,\"user_name\":\"joel\",\"seats_requested\":2}" },
+        "url": { "raw": "http://localhost:4000/api/bookings", "protocol": "http", "host": ["localhost"], "port": "4000", "path": ["api","bookings"] }
+      }
+    }
+  ]
+}
