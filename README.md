@@ -1,46 +1,46 @@
-\# Modex - Ticket Booking Backend
+# Modex - Ticket Booking Backend
 
 
 
-\## Overview
+## Overview
 
-This repository contains the backend for a ticket booking system built using \*\*Node.js\*\*, \*\*Express\*\*, and \*\*PostgreSQL\*\*.  
+This repository contains the backend for a ticket booking system built using **Node.js**, **Express**, and **PostgreSQL**.  
 
-The main objective is to support \*\*concurrent seat booking\*\* without allowing overbooking.  
+The main objective is to support **concurrent seat booking** without allowing overbooking.  
 
 The system uses PostgreSQL transactions and advisory locks to ensure safe and consistent seat allocation when multiple users attempt to book seats at the same time.
 
 
 
-\## Quick Demo (Local Setup)
+## Quick Demo (Local Setup)
 
 
 
-1\. Ensure PostgreSQL is installed and running.
+1. Ensure PostgreSQL is installed and running.
 
-2\. Create a database named `modex`.
+2. Create a database named `modex`.
 
-3\. Copy `.env.example` to `.env` and update the `DATABASE\_URL` connection string.
+3. Copy `.env.example` to `.env` and update the `DATABASE\_URL` connection string.
 
-4\. Install dependencies:
+4. Install dependencies:
 
 ```bash
 
 npm install
 
-5\. Run database migrations:
+5. Run database migrations:
 
 ```bash
 
 npm run migrate
 
-6\. Start the development server:
+6. Start the development server:
 
 ```bash
 
 npm run dev
 
-7\. Base URL for API requests:
+7. Base URL for API requests:
 
 ```bash
 
@@ -48,7 +48,7 @@ http://localhost:4000/api
 
 
 
-\## API Endpoints
+## API Endpoints
 
 
 
